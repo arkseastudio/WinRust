@@ -1,0 +1,14 @@
+target/
+/share
+/ripgrep
+/payload/*.exe
+*.log
+**/.claude/*
+!/.claude/settings.json
+CLAUDE.md
+.agent-notes/
+
+.env
+*.env
+*.key
+update-signing.key
